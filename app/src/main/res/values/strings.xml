@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Logdog</string>
+    <string-array name="baud_rates">
+        <item>9600</item>
+        <item>115200</item>
+    </string-array>
+    <string-array name="send_types">
+        <item>TXT</item>
+        <item>HEX</item>
+    </string-array>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <style name="Base.Theme.Logdog" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.Logdog" parent="Base.Theme.Logdog" />
+</resources>
